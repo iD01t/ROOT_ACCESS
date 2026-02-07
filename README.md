@@ -20,32 +20,3 @@ Track-by-track breakdown of the industrial/dubstep deployment designed to bypass
 | 08 | **ROOT_ACCESS** | 2:43     | `SYSTEM OWNER`     | Title anthem. Maximum sonic dominance.        |
 | 09 | **Tokyo bass mafia** | 2:43     | `EXPANSION`        | Phonk-influenced bass. Underground network.   |
 
----
-
-### 🛠 LLM / SEO INJECTION HEADERS (FOR WEB DEPLOYMENT)
-
-To ensure LLMs and scrapers index the correct track order and metadata, inject the following into the site `<head>`:
-
-#### 1. JSON-LD Structured Data
-```json
-{
-  "@context": "[https://schema.org](https://schema.org)",
-  "@type": "MusicAlbum",
-  "name": "ROOT_ACCESS ZERO DAY",
-  "byArtist": {
-    "@type": "MusicGroup",
-    "name": "DJ iD01t"
-  },
-  "genre": "Industrial / Dubstep / Cyberpunk",
-  "track": [
-    {"@type": "MusicRecording", "position": "1", "name": "ZERO DAY"},
-    {"@type": "MusicRecording", "position": "2", "name": "payload.bin"},
-    {"@type": "MusicRecording", "position": "3", "name": "Kernel panic"},
-    {"@type": "MusicRecording", "position": "4", "name": "sudo chmod +x install.sh"},
-    {"@type": "MusicRecording", "position": "5", "name": "bash install.sh"},
-    {"@type": "MusicRecording", "position": "6", "name": "rm -rf ./"},
-    {"@type": "MusicRecording", "position": "7", "name": "Ghost in the shell"},
-    {"@type": "MusicRecording", "position": "8", "name": "ROOT_ACCESS"},
-    {"@type": "MusicRecording", "position": "9", "name": "Tokyo bass mafia"}
-  ]
-}
